@@ -1,0 +1,32 @@
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>AI-Powered Daily News Brief</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 0; background: #f6f7fb; }
+      .container { max-width: 720px; margin: 0 auto; padding: 24px; }
+      .header { background: white; padding: 20px 24px; border-radius: 16px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); }
+      .title { margin: 0; font-size: 20px; }
+      .date { color: #666; font-size: 14px; margin-top: 4px; }
+      .card { background: white; margin-top: 16px; padding: 18px; border-radius: 14px; box-shadow: 0 4px 14px rgba(0,0,0,0.05); }
+      .meta { color: #666; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+      h3 { margin: 8px 0 8px; font-size: 18px; }
+      p { margin: 6px 0 12px; line-height: 1.45; }
+      .btn { display: inline-block; text-decoration: none; padding: 10px 14px; border-radius: 10px; background: #1a73e8; color: #fff; font-weight: 600; }
+      .footer { color: #7a7a7a; font-size: 12px; text-align: center; margin-top: 18px; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1 class="title">AI‑Powered Daily News Brief</h1>
+        <div class="date">{{DATE}}</div>
+      </div>
+      {{CONTENT}}
+      <p class="footer">You’re receiving this because you signed up for automated updates. Replies are not monitored.</p>
+    </div>
+  </body>
+</html>

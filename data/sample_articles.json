@@ -1,0 +1,29 @@
+[
+  {
+    "topic": "technology",
+    "title": "Chipmaker unveils energy\u2011efficient AI processor for edge devices",
+    "url": "https://example.com/ai-edge-chip",
+    "source": "TechTimes",
+    "publishedAt": "2025-11-04T10:00:00Z",
+    "content": "The new processor aims to bring real-time AI to cameras and sensors with lower power consumption.",
+    "description": "A new low-power AI chip targets edge inference workloads without data center power draw."
+  },
+  {
+    "topic": "world",
+    "title": "Global leaders meet to discuss climate financing mechanisms",
+    "url": "https://example.com/climate-finance",
+    "source": "World Desk",
+    "publishedAt": "2025-11-04T12:00:00Z",
+    "content": "Talks centered on mobilizing private capital and green bonds for adaptation and mitigation projects.",
+    "description": "Negotiations focus on unlocking funding to help developing nations transition to green energy."
+  },
+  {
+    "topic": "sports",
+    "title": "Underdogs clinch playoff berth with dramatic overtime win",
+    "url": "https://example.com/ot-win",
+    "source": "SportsLine",
+    "publishedAt": "2025-11-04T03:30:00Z",
+    "content": "A last-second field goal sealed the victory after a back-and-forth OT period.",
+    "description": "The team advances to the postseason after a nail-biter decided by special teams."
+  }
+]
